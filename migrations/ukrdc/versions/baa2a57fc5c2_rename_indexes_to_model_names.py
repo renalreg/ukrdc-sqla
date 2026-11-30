@@ -104,6 +104,24 @@ def upgrade():
         "ALTER INDEX IF EXISTS idx_observation_pid_serviceidcode_observationtime"
         " RENAME TO idx_observation_pid_observationcode_observationtime"
     )
+    # Names the old ukrdc_resources_database DDL gave them.
+    op.execute("ALTER INDEX IF EXISTS address_pid_idx RENAME TO ix_address_pid")
+    op.execute(
+        "ALTER INDEX IF EXISTS contactdetail_pid_idx RENAME TO ix_contactdetail_pid"
+    )
+    op.execute("ALTER INDEX IF EXISTS diagnosis_pid_idx RENAME TO ix_diagnosis_pid")
+    op.execute(
+        "ALTER INDEX IF EXISTS dialysissession_pid_idx RENAME TO ix_dialysissession_pid"
+    )
+    op.execute("ALTER INDEX IF EXISTS document_pid_idx RENAME TO ix_document_pid")
+    op.execute(
+        "ALTER INDEX IF EXISTS programmembership_pid_idx RENAME TO ix_programmembership_pid"
+    )
+    op.execute(
+        "ALTER INDEX IF EXISTS resultitem_orderid RENAME TO ix_resultitem_orderid"
+    )
+    op.execute("ALTER INDEX IF EXISTS treatment_pid_idx RENAME TO ix_treatment_pid")
+
 
     # Create the ones the database doesn't have. Each is looked up first, so a table whose
     # indexes all exist isn't touched (CREATE INDEX IF NOT EXISTS would still lock it
@@ -112,6 +130,8 @@ def upgrade():
         op.execute(
             f"DO $$ BEGIN IF to_regclass('{name}') IS NULL THEN {create}; END IF; END $$"
         )
+
+    op.execute("DROP INDEX IF EXISTS renaldiagnosis_pid_idx")
 
 
 def downgrade():
