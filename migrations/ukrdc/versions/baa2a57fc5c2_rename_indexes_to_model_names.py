@@ -122,7 +122,6 @@ def upgrade():
     )
     op.execute("ALTER INDEX IF EXISTS treatment_pid_idx RENAME TO ix_treatment_pid")
 
-
     # Create the ones the database doesn't have. Each is looked up first, so a table whose
     # indexes all exist isn't touched (CREATE INDEX IF NOT EXISTS would still lock it
     # against writes until the migration commits).
