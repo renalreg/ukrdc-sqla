@@ -51,7 +51,7 @@ INDEXES = {
     "ix_patientnumber_patientid": "CREATE INDEX ix_patientnumber_patientid ON patientnumber (patientid)",
     "ix_patientnumber_pid": "CREATE INDEX ix_patientnumber_pid ON patientnumber (pid)",
     "ix_patientrecord_ukrdcid": "CREATE INDEX ix_patientrecord_ukrdcid ON patientrecord (ukrdcid)",
-    "patientrecord_key2": "CREATE INDEX patientrecord_key2 ON patientrecord (sendingfacility, sendingextract, localpatientid)",
+    "patientrecord_key2": "CREATE UNIQUE INDEX patientrecord_key2 ON patientrecord (sendingfacility, sendingextract, localpatientid)",
     "ix_programmembership_pid": "CREATE INDEX ix_programmembership_pid ON programmembership (pid)",
     "ix_pvdelete_pid": "CREATE INDEX ix_pvdelete_pid ON pvdelete (pid)",
     "ix_resultitem_orderid": "CREATE INDEX ix_resultitem_orderid ON resultitem (orderid)",
