@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.3.2](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.1...v5.3.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **models:** removed non unique from ukrdc models ([#234](https://github.com/renalreg/ukrdc-sqla/issues/234)) ([f1c9451](https://github.com/renalreg/ukrdc-sqla/commit/f1c945133a243ba3d9f2ffe2a0d8317286ec64fa))
+
 ## [5.3.1](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.0...v5.3.1) (2026-12-02)
 
 
