@@ -32,9 +32,7 @@ class MasterRecord(Base):
     __tablename__ = "masterrecord"
     __table_args__ = (
         Index("masterrecord_id_key", "id"),
-        Index(
-            "masterrecord_nationalid_key", "nationalid", "nationalidtype"
-        ),
+        Index("masterrecord_nationalid_key", "nationalid", "nationalidtype"),
     )
 
     id: Mapped[int] = mapped_column(Integer, nullable=False)
