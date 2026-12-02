@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.3.4](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.3...v5.3.4) (2026-12-02)
+
+
+### Bug Fixes
+
+* use table_name and field_name as RRDataDefinition primary key ([#231](https://github.com/renalreg/ukrdc-sqla/issues/231)) ([67d9d05](https://github.com/renalreg/ukrdc-sqla/commit/67d9d059f3ef13ab553655178940c1edfcc8c086))
+
 ## [5.3.3](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.2...v5.3.3) (2026-12-02)
 
 
