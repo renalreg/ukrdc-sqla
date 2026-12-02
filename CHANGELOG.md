@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.3.3](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.2...v5.3.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **models:** revert removal of uniques ([78d462a](https://github.com/renalreg/ukrdc-sqla/commit/78d462af047dc211f456c3c76d7786b39b43e680))
+
 ## [5.3.2](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.1...v5.3.2) (2026-12-02)
 
 
