@@ -104,7 +104,6 @@ class PatientRecord(Base):
             "sendingfacility",
             "sendingextract",
             "localpatientid",
-            unique=True,
         ),
     )
 
