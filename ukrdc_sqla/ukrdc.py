@@ -2645,10 +2645,10 @@ class RRDataDefinition(Base):
     __tablename__ = "rr_data_definition"
 
     upload_key: Mapped[str | None] = mapped_column(String(5))
-    __mapper_args__ = {"primary_key": [upload_key]}
-
     table_name = mapped_column("TABLE_NAME", String(30), nullable=False)
     field_name: Mapped[str] = mapped_column(String(30), nullable=False)
+    __mapper_args__ = {"primary_key": [table_name, field_name]}
+
     code_id: Mapped[str | None] = mapped_column(String(10))
     mandatory: Mapped[Decimal | None] = mapped_column(Numeric(1, 0))
 
