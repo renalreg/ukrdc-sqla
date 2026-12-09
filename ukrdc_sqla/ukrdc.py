@@ -2619,7 +2619,7 @@ class RRCodes(Base):
 
     id: Mapped[str] = mapped_column(String(10))
     __mapper_args__ = {"primary_key": [id]}
-    rr_code = mapped_column("rr_code", String(10))
+    rr_code = mapped_column("rr_code", String(12))
 
     description_1: Mapped[str | None] = mapped_column(String(255))
     description_2: Mapped[str | None] = mapped_column(String(70))
