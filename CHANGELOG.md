@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.3.6](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.5...v5.3.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* remove drop_triggers and create_triggers ([#242](https://github.com/renalreg/ukrdc-sqla/issues/242)) ([c4f31bc](https://github.com/renalreg/ukrdc-sqla/commit/c4f31bc54123abf9a036329cf1b64433bc5c861e))
+* remove unused trigger import in rr_code migration ([#243](https://github.com/renalreg/ukrdc-sqla/issues/243)) ([74cd883](https://github.com/renalreg/ukrdc-sqla/commit/74cd883d43a9a72c36032198a2ae2094fe2d0e77))
+
 ## [5.3.5](https://github.com/renalreg/ukrdc-sqla/compare/v5.3.4...v5.3.5) (2026-12-11)
 
 
