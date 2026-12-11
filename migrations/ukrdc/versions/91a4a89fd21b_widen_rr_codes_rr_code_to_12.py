@@ -8,7 +8,6 @@ Create Date: 2026-12-09 14:47:29.672490
 
 import sqlalchemy as sa
 from alembic import op
-from triggers import create_triggers, drop_triggers
 from views import create_views, drop_views
 
 revision = "91a4a89fd21b"
